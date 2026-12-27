@@ -1,0 +1,7 @@
+streamlit>=1.36,<2
+pandas>=2.2,<3
+numpy>=1.26,<2.2
+soundfile>=0.12,<1
+scipy>=1.13,<2
+tensorflow>=2.15,<2.19
+tensorflow-hub>=0.16,<0.17
